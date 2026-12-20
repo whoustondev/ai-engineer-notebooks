@@ -1,0 +1,6 @@
+# Versions used by the notebook in Colab are noted where it pinned them.
+nltk>=3.9          # notebook: 3.9.1
+numpy>=1.26        # notebook: 1.26.4
+pandas>=2.2        # notebook: 2.2.2
+scipy>=1.13        # notebook: 1.13.1
+gensim>=4.3        # notebook: 4.3.3
